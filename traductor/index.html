@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Traductor futu bot</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Bienvenido a mi Traductor Futurista</h1>
+
+    <div class="card">
+       <img src="img/logo.png" alt="FutuBot" class="foto-redonda">
+
+        <h2>coloca la palabra a traducir🌐:</h2>
+        <textarea id="entrada" placeholder="Ingresa el texto aquí..."></textarea>
+
+        <div class="botones">
+            <button id="boton">Traducir</button>
+            <button id="botonBorrar">Borrar</button>
+        </div>
+
+        <p id="salida" class="resultado">traducción🌐: ...</p>
+
+        <div id="historial">
+            <h3>Historial 📖:</h3>
+            <ul id="listaHistorial"></ul>
+        </div>
+    </div>
+
+    <div class="caja">
+        <p>Hola, soy Alex y esta es mi primera página web.</p>
+        <p>Ya entiendo HTML y CSS nivel básico.</p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+<script src="diccionario.js"></script>
+<script src="script.js"></script>
+<!-- Barra superior -->
+<div class="barra-superior">
+  <p>🚀 Traduce con FutuBot 📝💬 ¡Aprende rápido y divertido! 🌟</p>
+</div>
+
+<style>
+/* Contenedor de la barra */
+.barra-superior {
+  width: 100%;
+  background: linear-gradient(90deg, #4b6cb7, #182848); /* degradado pro */
+  overflow: hidden;
+  white-space: nowrap;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 10px 0;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+  font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+
+/* Texto que se mueve */
+.barra-superior p {
+  display: inline-block;
+  padding-left: 100%;
+  color: #fff;
+  font-size: 18px;
+  font-weight: bold;
+  animation: moverTexto 15s linear infinite;
+}
+
+/* Animación del ticker */
+@keyframes moverTexto {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-100%); }
+}
+</style>
+<p>🚀 <span class="emoji">📝</span> Traduce con FutuBot 💬 🌟</p>

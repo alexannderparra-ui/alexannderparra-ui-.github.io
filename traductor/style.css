@@ -1,0 +1,207 @@
+/* Fondo general */
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #0a0f24, #1a2d4d);
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+/* Títulos */
+h1 {
+    margin-top: 30px;
+    font-size: 2em;
+    color: #4ee5f1;
+}
+
+/* Caja principal */
+.card {
+    background: rgba(30,30,60,0.85);
+    color: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 0 25px rgba(0,0,0,0.5);
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+/* Logo */
+.logo {
+    width: 150px;
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+textarea {
+    width: 100%;
+    height: 120px;
+    border-radius: 12px;
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    outline: none;
+    resize: none;
+    background: rgba(255,255,255,0.9);
+    color: black;
+}
+
+/* Botones */
+.botones {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+button {
+    padding: 12px 25px;
+    font-size: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    transition: 0.2s all ease-in-out;
+}
+
+#boton {
+    background: #4e9af1;
+    color: white;
+}
+
+#boton:hover {
+    background: #2e78d4;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+#boton:active {
+    transform: scale(0.95);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Botón borrar */
+#botonBorrar {
+    background: #f14e4e;
+    color: white;
+}
+
+#botonBorrar:hover {
+    background: #d42f2f;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.4);
+}
+
+#botonBorrar:active {
+    transform: scale(0.95);
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+/* Resultado */
+.resultado {
+    margin-top: 25px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #4ee5f1;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: 0.4s all ease-in-out;
+}
+
+.resultado.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Historial */
+#historial {
+    margin-top: 25px;
+    text-align: left;
+    background: rgba(0,0,0,0.2);
+    padding: 15px;
+    border-radius: 12px;
+    max-height: 200px;
+    overflow-y: auto;
+}
+
+#historial h3 {
+    margin-top: 0;
+    color: #4e9af1;
+    font-size: 18px;
+}
+
+#listaHistorial li {
+    margin: 5px 0;
+    padding: 8px 12px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 8px;
+    font-size: 16px;
+    transition: 0.2s all ease-in-out;
+}
+
+#listaHistorial li:hover {
+    background: rgba(78,154,241,0.3);
+    transform: translateX(5px);
+}
+
+/* Caja extra */
+.caja {
+    background: rgba(30,30,60,0.8);
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+
+
+.barra-superior p span.emoji {
+  animation: parpadeo 1.5s infinite;
+  display: inline-block;
+}
+
+@keyframes parpadeo {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.3); }
+}
+
+.foto-redonda {
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  object-fit: cover;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  border: 4px solid rgba(255,255,255,0.3);
+}
+.barra-superior {
+  background: linear-gradient(270deg, #4b6cb7, #182848, #4b6cb7);
+  background-size: 600% 600%;
+  animation: gradAnim 20s ease infinite;
+}
+
+
+.foto-redonda {
+  width: 120px;
+  height: 120px;
+  border-radius: 100%;
+  object-fit: cover;
+  border: 4px solid rgba(255,255,255,0.3);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+  animation: pulso 2s infinite ease-in-out; /* pulso constante */
+  transition: transform 0.4s ease, box-shadow 0.4s ease, border-color 0.4s ease;
+}
+
+/* Pulso constante */
+@keyframes pulso {
+  0%, 100% { transform: scale(1); box-shadow: 0 8px 20px rgba(0,0,0,0.5); border-color: rgba(255,255,255,0.3);}
+  50% { transform: scale(1.05); box-shadow: 0 12px 25px rgba(78,154,241,0.8); border-color: rgba(78,154,241,0.6);}
+}
+
+/* Hover futurista */
+.foto-redonda:hover {
+  transform: scale(1.15) rotate(5deg);
+  box-shadow: 0 15px 35px rgba(78,154,241,1);
+  border-color: rgba(78,154,241,1);
+}
+
